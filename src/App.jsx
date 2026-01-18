@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { 
+import {
   Shield, Zap, Terminal, Lock, Activity, ArrowRight, ExternalLink,
   AlertTriangle, Server, UserCheck, Layers, FileCode, Youtube,
   Database, Cpu, Info, CheckCircle, Target, BookOpen, Search,
@@ -7,7 +7,7 @@ import {
   RefreshCw, Eye, GitBranch, Key, FileWarning, Ban, Fingerprint,
   Clock, ArrowDown, Box, Globe, Filter, Brain
 } from 'lucide-react';
-import { 
+import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer
 } from 'recharts';
 
@@ -124,7 +124,7 @@ const App = () => {
 
   return (
     <div className="min-h-screen bg-[#020617] text-slate-300 font-sans selection:bg-sky-500/30 overflow-hidden">
-      
+
       {/* Sidebar Nav */}
       <nav className="fixed left-0 top-0 bottom-0 w-20 border-r border-slate-800 bg-[#020617]/80 backdrop-blur-xl flex flex-col items-center py-6 z-[100]">
         <div className="w-10 h-10 bg-slate-800 rounded-xl flex items-center justify-center mb-6 border border-slate-700 shadow-inner">
@@ -134,7 +134,7 @@ const App = () => {
           {navItems.map(item => {
              const IconComponent = item.icon;
              return (
-              <button 
+              <button
                 key={item.id}
                 onClick={() => setActiveTab(item.id)}
                 className={`group relative p-2.5 rounded-xl transition-all duration-300 ${activeTab === item.id ? 'bg-sky-500 text-white shadow-xl' : 'text-slate-600 hover:text-slate-400 hover:bg-slate-800'}`}
@@ -155,13 +155,13 @@ const App = () => {
           <span className="text-xs font-mono text-slate-400 font-bold uppercase tracking-widest">AWS re:Invent 2025 Security Recap</span>
         </div>
         <div className="flex items-center gap-4">
-          <span className="text-[10px] font-mono text-slate-600">HAIEN FENG | 15 MIN</span>
+          <span className="text-[10px] font-mono text-slate-600">HAIEN FENG</span>
         </div>
       </header>
 
       {/* Main Content */}
       <main className="pl-20 pt-14 h-screen overflow-y-auto custom-scrollbar">
-        
+
         {/* COVER */}
         {activeTab === 'cover' && (
           <section className="h-[calc(100vh-56px)] flex flex-col justify-center px-20 animate-in fade-in duration-1000">
@@ -177,7 +177,7 @@ const App = () => {
                 From <b className="text-white">Identity Delegation</b> to <b className="text-white">Autonomous Remediation</b>,<br/>
                 a deep dive into Enterprise AI Agent Security Architecture.
               </p>
-              
+
               <div className="grid grid-cols-3 gap-6 mb-12">
                 <div className="p-5 bg-slate-900/50 rounded-xl border border-slate-800">
                   <div className="text-3xl font-black text-sky-400 mb-1">SEC313</div>
@@ -217,7 +217,7 @@ const App = () => {
                 <p className="text-slate-500 leading-relaxed uppercase tracking-widest text-[10px] font-bold">Why This Matters Now</p>
               </div>
             </div>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="p-8 bg-slate-900/30 border border-slate-800 rounded-2xl space-y-5">
                 <div className="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center text-slate-500"><Eye size={24} /></div>
@@ -235,7 +235,7 @@ const App = () => {
                   <span className="px-3 py-1 bg-slate-800 rounded text-[10px] text-slate-500 font-bold">Stateless</span>
                 </div>
               </div>
-              
+
               <div className="p-8 bg-sky-500/5 border border-sky-500/20 rounded-2xl space-y-5 shadow-xl">
                 <div className="w-12 h-12 bg-sky-500/20 rounded-xl flex items-center justify-center text-sky-500"><Zap size={24} /></div>
                 <h3 className="text-xl font-bold text-sky-400 tracking-tight">2025: Active Execution</h3>
@@ -282,7 +282,7 @@ const App = () => {
             {/* Architecture Diagram */}
             <div className="bg-[#01080E] border border-slate-800 rounded-2xl p-10 mb-8">
               <div className="flex flex-col gap-6">
-                
+
                 {/* Layer 1: User */}
                 <div className="flex items-center gap-4">
                   <div className="w-32 text-right">
@@ -419,7 +419,7 @@ const App = () => {
                </div>
                <SessionLink id="SEC313" title="Agent identity/delegation" url="https://www.youtube.com/watch?v=26gnzQkep2w" />
             </div>
-            
+
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {/* Left: Flow Diagram */}
               <div className="space-y-6">
@@ -668,7 +668,7 @@ const App = () => {
                         </div>
                      </div>
                   </div>
-                  
+
                   {/* MTTR Chart */}
                   <div className="bg-slate-900/30 p-6 rounded-2xl border border-slate-800">
                     <h4 className="text-[10px] font-bold text-slate-600 uppercase mb-6 tracking-widest text-center">MTTR Comparison (Minutes)</h4>
@@ -693,7 +693,7 @@ const App = () => {
                     </div>
                   </div>
                </div>
-               
+
                <div className="lg:col-span-5 flex flex-col gap-6">
                   <div className="p-8 bg-emerald-500/5 border border-emerald-500/20 rounded-2xl flex-1">
                      <div className="w-14 h-14 bg-emerald-500/20 rounded-xl flex items-center justify-center mb-6 text-emerald-500"><Zap size={28}/></div>
@@ -731,7 +731,7 @@ const App = () => {
           <section className="p-16 animate-in slide-in-from-right-10 duration-700">
             <h2 className="text-3xl font-black text-white mb-2 italic tracking-tighter">Amazon Bedrock Guardrails v2</h2>
             <p className="text-slate-500 uppercase tracking-widest text-[10px] font-bold mb-10">Multi-layer Defense for LLM Applications</p>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                <div className="bg-slate-900/50 rounded-2xl border border-slate-800 p-6">
                   <h4 className="flex items-center gap-3 text-amber-500 font-bold uppercase text-xs mb-6">
@@ -745,7 +745,7 @@ const App = () => {
                      <p className="text-xs text-slate-400 mt-2">Instructional override attempt detected, input filtered before reaching model</p>
                   </div>
                </div>
-               
+
                <div className="bg-slate-900/50 rounded-2xl border border-slate-800 p-6">
                   <h4 className="flex items-center gap-3 text-emerald-500 font-bold uppercase text-xs mb-6">
                      <CheckCircle size={16} /> Contextual Grounding
@@ -802,18 +802,18 @@ const App = () => {
           <section className="p-16 animate-in slide-in-from-right-10 duration-700">
             <h2 className="text-3xl font-black text-white mb-2 italic tracking-tighter">Agent Threat Models & Defenses</h2>
             <p className="text-slate-500 uppercase tracking-widest text-[10px] font-bold mb-10">Common Attack Patterns & Mitigations</p>
-            
+
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {/* Attack Scenarios */}
               <div className="space-y-4">
                 <h4 className="text-white font-bold mb-4">Common Attack Scenarios</h4>
                 {attackScenarios.map((scenario, i) => (
-                  <div 
+                  <div
                     key={i}
                     onClick={() => setActiveScenario(i)}
                     className={`p-5 rounded-xl border cursor-pointer transition-all ${
-                      activeScenario === i 
-                        ? 'bg-sky-500/10 border-sky-500/30' 
+                      activeScenario === i
+                        ? 'bg-sky-500/10 border-sky-500/30'
                         : 'bg-slate-900/50 border-slate-800 hover:border-slate-700'
                     }`}
                   >
@@ -834,13 +834,13 @@ const App = () => {
                   <span className="text-[9px] text-sky-500 font-bold uppercase tracking-widest">Active Scenario</span>
                   <h4 className="text-xl font-bold text-white mt-1">{attackScenarios[activeScenario].name}</h4>
                 </div>
-                
+
                 <div className="space-y-4">
                   <div className="p-4 bg-red-500/5 border border-red-500/20 rounded-lg">
                     <div className="text-[10px] text-red-500 font-bold uppercase mb-2">Attack Vector</div>
                     <p className="text-xs text-slate-300 font-mono">{attackScenarios[activeScenario].example}</p>
                   </div>
-                  
+
                   <div className="p-4 bg-emerald-500/5 border border-emerald-500/20 rounded-lg">
                     <div className="text-[10px] text-emerald-500 font-bold uppercase mb-2">Defense Strategy</div>
                     <p className="text-xs text-slate-300">{attackScenarios[activeScenario].defense}</p>
@@ -868,7 +868,7 @@ const App = () => {
                     {attackScenarios[activeScenario].name}
                   </span>
                 </div>
-                <button 
+                <button
                   onClick={runSimulation}
                   disabled={isSimulating}
                   className="px-5 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 text-[10px] font-bold rounded transition-all active:scale-95 disabled:opacity-30"
@@ -885,12 +885,12 @@ const App = () => {
                 {simulationLogs.map((log, i) => (
                   <div key={i} className="flex gap-4 border-l-2 border-slate-800 pl-4 py-1 animate-in slide-in-from-left-2">
                     <span className={`w-14 text-[9px] font-black tracking-widest ${
-                      log.t === 'SYS' ? 'text-slate-600' : 
-                      log.t === 'SEC' ? 'text-emerald-500' : 
+                      log.t === 'SYS' ? 'text-slate-600' :
+                      log.t === 'SEC' ? 'text-emerald-500' :
                       log.t === 'AVP' ? 'text-purple-500' :
                       log.t === 'GUARD' ? 'text-amber-500' :
                       log.t === 'WARN' ? 'text-amber-500' :
-                      log.t === 'BLOCK' ? 'text-red-500' : 
+                      log.t === 'BLOCK' ? 'text-red-500' :
                       log.t === 'REPORT' ? 'text-sky-500' : 'text-sky-400'
                     }`}>
                       [{log.t}]
@@ -908,7 +908,7 @@ const App = () => {
           <section className="p-16 animate-in slide-in-from-right-10 duration-700">
              <h2 className="text-3xl font-black text-white italic mb-2 tracking-tighter">Evaluation & Red Teaming</h2>
              <p className="text-slate-500 uppercase tracking-widest text-[10px] font-bold mb-10">Continuous Security Validation</p>
-             
+
              <div className="grid grid-cols-1 md:grid-cols-4 gap-5 mb-10">
                 {[
                   { t: "Attack Generator", d: "Industrial-scale malicious payload generation covering known attack patterns", icon: Target },
@@ -955,7 +955,7 @@ const App = () => {
           <section className="p-16 animate-in slide-in-from-right-10 duration-700">
             <h2 className="text-3xl font-black text-white italic mb-2 tracking-tighter">Implementation Roadmap</h2>
             <p className="text-slate-500 uppercase tracking-widest text-[10px] font-bold mb-12">Phased Approach to Agent Security</p>
-            
+
             <div className="relative max-w-3xl">
                <div className="absolute left-0 top-0 bottom-0 w-px bg-slate-800"></div>
                {[
@@ -989,7 +989,7 @@ const App = () => {
                 <p className="text-slate-400 mb-8 leading-relaxed font-light italic text-lg">
                   "Security isn't a barrier to Agent adoption — it's the prerequisite for unleashing their productivity."
                 </p>
-                
+
                 <div className="grid grid-cols-3 gap-4 mb-8">
                   <div className="p-4 bg-black/30 rounded-xl">
                     <div className="text-2xl font-black text-sky-400">SEC313</div>
@@ -1016,11 +1016,11 @@ const App = () => {
       {/* Footer */}
       <footer className="fixed bottom-0 left-20 right-0 h-10 border-t border-slate-800 bg-[#020617] px-10 flex items-center justify-between z-40">
         <div className="text-[9px] font-mono text-slate-600 flex items-center gap-4">
-          <span className="uppercase tracking-widest">Technical Deep Dive | Secure Agentic Architectures</span>
+          <span className="uppercase tracking-widest">Secure Agentic Architectures</span>
         </div>
         <div className="text-[9px] font-mono text-slate-600 flex items-center gap-6">
           {navItems.map((item, i) => (
-            <span 
+            <span
               key={item.id}
               className={`cursor-pointer transition-colors ${activeTab === item.id ? 'text-sky-500' : 'hover:text-slate-400'}`}
               onClick={() => setActiveTab(item.id)}
